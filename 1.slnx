@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="defend/defend.vcxproj" Id="2e142e2f-5b49-40b5-9c2f-ac497f171299" />
+  <Project Path="defend2/defend2.vcxproj" Id="0319d192-703e-4936-9bca-954afdbe3928" />
+  <Project Path="defend3/defend3.vcxproj" Id="095a9007-dfd2-4134-a3bf-f6470920d72c" />
+  <Project Path="Project1/Project1.vcxproj" Id="9811d7f5-a8dc-432e-812b-2e2bd7fde170" />
+  <Project Path="Project3/Project3.vcxproj" Id="a090f2e7-6496-4d4b-a304-7562c467feca" />
+  <Project Path="Project4/Project4.vcxproj" Id="06c1689f-791d-4ece-b2c3-9380a63b189a" />
+</Solution>

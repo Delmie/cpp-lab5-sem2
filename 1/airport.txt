@@ -1,0 +1,8 @@
+Москва 101 Boeing737
+Санкт-Петербург 205 AirbusA320
+Сочи 308 SukhoiSuperjet
+Москва 154 AirbusA330
+Казань 402 Boeing747
+Москва 89 Boeing777
+Новосибирск 253 AirbusA319
+Екатеринбург 167 Boeing737
